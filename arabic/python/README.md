@@ -1,3 +1,4 @@
+
 ## Implementation of several deep learning models for recovering Arabic language diacritics
 
 This is the Pytorch implementation of the models as described in my paper 

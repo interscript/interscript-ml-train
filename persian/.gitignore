@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.env
+checkpoints/
+models/
+*.pt
+*.onnx
+.mypy_cache/
+.pytest_cache/
+.DS_Store
+
+# Large JSONL datasets — fetched via scripts/convert_*.py
+data/*.jsonl

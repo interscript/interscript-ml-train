@@ -9,7 +9,7 @@
 5. **Paid Modal** — parallel training runs OK.
 
 ## Constraints
-- **One repo per model**: rababa stays in `rababa/`, secryst in `secryst/`. Shared training infra lives in `ml-models/`.
+- **One repo per model**: rababa stays in `rababa/`, secryst in `secryst/`. Shared training infra lives in `interscript-ml/`.
 - **Manifest versioning is the API**. Runners look up by task key. `version` is semver.
 - **Browser budget**: ≤ 30 MB int8 per model. Server budget: ≤ 200 MB fp16 per model.
 - **Zero breaking changes** during the transition: old model URLs continue to serve while new ones roll out behind a version flag.
@@ -55,7 +55,7 @@ secryst/                      (NEW standalone repo, mirrors rababa layout)
 ├── configs/
 └── tests/
 
-ml-models/                    (SHARED infra, unchanged)
+interscript-ml/                    (SHARED infra, unchanged)
 ├── src/framework/            # config, registry, trainer, exporter
 ├── src/tasks/                # task configs + data modules
 ├── modal_app.py              # dispatch — calls into rababa/secryst
@@ -68,7 +68,7 @@ ml-models/                    (SHARED infra, unchanged)
 **Problem**: teacher brings dataset bias; doesn't "know rules" beyond what's in the gold data.
 **New plan**:
 
-- **Tier 1 (default)**: Direct supervised training on gold labels. ~25M char transformer with modern attention + regularization. This matches the existing `ml-models/src/tasks/rababa_arabic/config.yaml`.
+- **Tier 1 (default)**: Direct supervised training on gold labels. ~25M char transformer with modern attention + regularization. This matches the existing `interscript-ml/src/tasks/rababa_arabic/config.yaml`.
 - **Tier 2 (only if Tier 1 isn't good enough)**: Use a teacher as a **noisy augmentation oracle**, not as the source of truth:
   - Teacher is a larger model trained on the same gold data.
   - Teacher labels large amounts of UNLABELED Arabic text.
@@ -83,7 +83,7 @@ This means we **don't burn a teacher GPU until we know we need one.**
 ### Phase 0 — Foundations (1 week)
 - Modal auth (`modal token new`), volumes (datasets, checkpoints, models).
 - Dataset fetch pipelines: Tashkeela++, Hebrew NC, Wiktionary Thai-IPA.
-- Shared base config in `ml-models/configs/base.yaml`.
+- Shared base config in `interscript-ml/configs/base.yaml`.
 - `modal_app.py` skeleton in both `rababa/` and `secryst/`.
 - See [01-phase0-foundations.md](01-phase0-foundations.md)
 

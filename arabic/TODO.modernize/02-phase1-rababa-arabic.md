@@ -65,7 +65,7 @@ def export_student(model, onnx_path: str, vocab_path: str):
 ### 1.3 Manifest + GitHub release
 - Cut `rababa_arabic-v0.1.0` tag.
 - Upload: `models/rababa_arabic-v0.1.0-q8.onnx`, `-vocab.json`, SHA256SUMS.
-- Update `ml-models/npm/models/manifest.json`: version `0.1.0`, status `research`.
+- Update `interscript-ml/npm/models/manifest.json`: version `0.1.0`, status `research`.
 - jsDelivr auto-mirrors via `https://cdn.jsdelivr.net/gh/interscript/rababa@rababa_arabic-v0.1.0/`.
 
 ### 1.4 TS runtime update

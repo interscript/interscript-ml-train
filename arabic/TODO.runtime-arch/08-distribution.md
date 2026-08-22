@@ -1,6 +1,6 @@
 # 08 — Model index + release channels (MECE)
 
-- Primary: GitHub Releases on interscript/ml-models (training repo) —
+- Primary: GitHub Releases on interscript/interscript-ml (training repo) —
   PROPOSE releases with manifest table; user tags, never us
 - Canonical mirrors: HuggingFace interscript org (one repo per model or
   a dataset repo with all zips)

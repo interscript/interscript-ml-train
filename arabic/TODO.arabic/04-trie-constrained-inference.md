@@ -28,7 +28,7 @@ but not wired into the inference path.
 - Solution: post-process the ONNX logits in TS using a small lexicon
   shipped alongside the ONNX model. The lexicon is the JSON file from
   4.1.
-- New file in ml-models: `src/ml/models/rababa/constrained.ts`.
+- New file in interscript-ml: `src/ml/models/rababa/constrained.ts`.
 
 ### 4.4 Add a CLI for standalone trie decode
 - `python -m rababa.cli decode --task rababa_arabic_pro --text "..." --constrained`
@@ -44,7 +44,7 @@ but not wired into the inference path.
 - `src/rababa/cli.py` (add `decode` subcommand)
 - `scripts/build_lexicon.py` (already exists; verify + call from pipeline)
 - `tests/decoding/test_constrained.py` (new — specs for trie decode)
-- `ml-models/.../constrained.ts` (new — TS port)
+- `interscript-ml/.../constrained.ts` (new — TS port)
 
 ## Open questions
 - Lexicon size at v0.5.0: should we cap (e.g. top-100K most-frequent

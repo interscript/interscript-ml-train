@@ -8,7 +8,7 @@ becoming a maintenance burden.
 
 ### 6.1 Quarterly retrain
 
-`ml-models/modal_app.py` — scheduled job (Modal cron):
+`interscript-ml/modal_app.py` — scheduled job (Modal cron):
 ```python
 @app.function(schedule=modal.Period(days=90))
 def quarterly_retrain():

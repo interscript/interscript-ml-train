@@ -121,7 +121,7 @@ Task configs (`rababa_arabic.yaml`, etc.) extend base.
 
 ### 0.5 Manifest versioning
 
-`ml-models/npm/models/manifest.json` becomes:
+`interscript-ml/npm/models/manifest.json` becomes:
 ```json
 {
   "schema_version": 1,

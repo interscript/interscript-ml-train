@@ -114,7 +114,7 @@ more MLM epochs, or tier-2 distillation — see
 
 ## Stage 7 — Release
 
-1. Update `ml-models/npm/models/manifest.json`: bump rababa_arabic
+1. Update `interscript-ml/npm/models/manifest.json`: bump rababa_arabic
    to `0.1.0`, status `stable`.
 2. Upload artifacts to GitHub Release `rababa_arabic-v0.1.0`:
    - `rababa_arabic-v0.1.0-q8.onnx`
@@ -270,7 +270,7 @@ same Nakdimon test split.
 ## Stage 7 — Release
 
 Same template as Arabic Stage 7:
-1. Update `ml-models` manifest: `rababa_hebrew` 0.1.0, status `stable`.
+1. Update `interscript-ml` manifest: `rababa_hebrew` 0.1.0, status `stable`.
 2. Upload artifacts to GH release `rababa_hebrew-v0.1.0`.
 3. Update TS `setRababaConfig("hebrew-v0.1", ...)`.
 4. Bump Ruby gem to v0.4.0; update `Interscript.rababa_configs["hebrew-v0.1"]`.

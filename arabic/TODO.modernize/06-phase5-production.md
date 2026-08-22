@@ -41,7 +41,7 @@ For browsers without ONNX runtime support (very old Safari):
 - Manifest supports `rollout_percentage: 0..100` per model version.
 - Runner honors it: clients randomly include themselves in cohort.
 - Bump `1% → 10% → 50% → 100%` over a week.
-- Rollback: revert manifest in `ml-models/npm/models/manifest.json`.
+- Rollback: revert manifest in `interscript-ml/npm/models/manifest.json`.
 
 ### 5.5 Telemetry
 
